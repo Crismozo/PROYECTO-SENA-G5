@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Avisos de Mantenimiento.net</title>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+  <header>
+    <div class="menu-icon">&#9776;</div>
+    <div>Avisos de Mantenimiento</div>
+    <div class="logo-circle">🔥</div>
+  </header>
+
+  <main class="dashboard">
+    <div class="container">
+      <section class="panel">
+        <h3 class="panel-title">Notificaciones</h3>
+        <div class="panel-body">
+          <button class="panel-btn">Crear Aviso de Mantenimiento</button>
+          <button class="panel-btn">Búsqueda de Avisos</button>
+        </div>
+      </section>
+
+     <!--<section class="panel">
+        <h3 class="panel-title">Master Data</h3>
+        <div class="panel-body">
+          <button class="panel-btn">Explorador de datos maestros</button>
+        </div>
+      </section>-->
+
+      <section class="panel">
+        <h3 class="panel-title">Funciones</h3>
+        <div class="panel-body">
+          <button class="panel-btn">Ítems pendientes (0)</button>
+          <button class="panel-btn">Cerrar sesión</button>
+        </div>
+      </section>
+    </div>
+
+    <div style="text-align:center;margin-top:30px;">
+      <a href="index.html">Volver a Ingresar</a>
+    </div>
+  </main>
+  <script>
+    // Añadir comportamiento al botón "Crear Aviso de Mantenimiento" sin cambiar texto
+    document.addEventListener('DOMContentLoaded', function () {
+      const buttons = Array.from(document.querySelectorAll('.panel-btn'));
+
+      // Botón "Crear Aviso de Mantenimiento"
+      const crear = buttons.find(b => b.textContent && b.textContent.trim() === 'Crear Aviso de Mantenimiento');
+      if (crear) {
+        crear.addEventListener('click', function () {
+          window.location.href = 'crear-aviso.html';
+        });
+      }
+
+      // Botón "Búsqueda de Avisos"
+      const busqueda = buttons.find(b => b.textContent && b.textContent.trim() === 'Búsqueda de Avisos');
+      if (busqueda) {
+        busqueda.addEventListener('click', function () {
+          window.location.href = 'busqueda.html';
+        });
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+# Archivos compilados de Java
+*.class
+*.jar
+*.war
+*.ear
+bin/
+out/
+
+# Archivos de configuración de IDEs
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+*.eclipse
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependencias externas (no versionar el driver)
+lib/*.jar
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
+*.bak
+*.swp

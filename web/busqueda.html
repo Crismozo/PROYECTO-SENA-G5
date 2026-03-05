@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Búsqueda de Avisos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="menu-icon">&#9776;</div>
+    <div>Avisos de Mantenimiento</div>
+    <div class="logo-circle">🔥</div>
+  </header>
+
+  <main class="form-page">
+    <div class="form-wrapper">
+      <h2>Búsqueda de Avisos</h2>
+      <form>
+       
+        <div class="input-row">
+          <div>
+            <label for="fechaDesde">Creado el (desde)</label>
+            <input type="date" id="fechaDesde" name="fechaDesde">
+          </div>
+          <div>
+            <label for="fechaHasta">Creado el (hasta)</label>
+            <input type="date" id="fechaHasta" name="fechaHasta">
+          </div>
+        </div>
+
+       
+        <div class="input-row">
+          <input type="checkbox" id="programar" name="programar">
+          <label for="programar">Programar alrededor de</label>
+        </div>
+
+        <label for="creadoPor">Creado por</label>
+        <input type="text" id="creadoPor" name="creadoPor">
+
+        <label for="autorAviso">Autor del aviso</label>
+        <input type="text" id="autorAviso" name="autorAviso">
+
+        <label for="tipoEtiqueta">Tipo Etiqueta</label>
+        <input type="text" id="tipoEtiqueta" name="tipoEtiqueta">
+
+        <label for="anomalia">Anomalía</label>
+        <input type="text" id="anomalia" name="anomalia">
+
+        <label for="naturaleza">Naturaleza</label>
+        <input type="text" id="naturaleza" name="naturaleza">
+
+        <label for="numEtiqueta">Num. Etiq.</label>
+        <input type="text" id="numEtiqueta" name="numEtiqueta">
+      </form>
+    </div>
+  </main>
+
+ 
+  <div class="form-footer">
+    <button type="reset" class="small">Borrar campos</button>
+    <button type="button" class="small">Grabar variante</button>
+    <button type="submit" class="small" style="background:#c0392b; color:white;">Buscar</button>
+  </div>
+</body>
+</html>
+

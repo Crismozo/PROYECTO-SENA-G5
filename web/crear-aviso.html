@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Crear Aviso</title>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+  <header>
+    <div class="menu-icon">&#9776;</div>
+    <div>Crear Aviso</div>
+    <div class="logo-circle">🔥</div>
+  </header>
+
+  <main class="form-page">
+    <div class="form-wrapper">
+      <form id="create-form">
+        <label>Clase de aviso*</label>
+        <select>
+           <option>--</option>
+          <option>Mantenimiento</option>
+          <option>Operativo</option>
+        </select>
+
+        <label>Tipo Etiqueta*</label>
+        <select>
+          <option>--</option>
+          <option>Azul</option>
+          <option>roja</option>
+        </select>
+
+        <label>Texto breve*</label>
+        <input type="text" placeholder="Texto breve">
+
+        <label>Ubic.técnica</label>
+        <div class="input-row">
+          <input type="text" placeholder="Ubic.técn.">
+          <button type="button" class="small">🔍</button>
+          <button type="button" class="small">📷 Escáner</button>
+        </div>
+
+        <label>Prioridad*</label>
+        <select>
+          <option>--</option>
+          <option>Alta</option>
+          <option>Media</option>
+          <option>Baja</option>
+        </select>
+
+        <label>Anomalía*</label>
+        <select>
+          <option>--</option>
+          <option>Calidad</option>
+          <option>Seguridad</option>
+          <option>Condicion Basica</option>
+          <option>Anomalia Menor</option>
+        </select>
+
+         <label>Descripción Detallada</label>
+        <input type="text" placeholder="Texto">
+      </form>
+    </div>
+
+    <footer class="form-footer">
+      <button class="panel-btn">Borrar campos</button>
+      <button class="panel-btn">Almacenar</button>
+      <button class="panel-btn" style="background:#c0392b;color:white;">Enviar</button>
+    </footer>
+  </main>
+</body>
+</html>

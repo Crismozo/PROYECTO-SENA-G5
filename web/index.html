@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Prometheus Mobile</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="menu-icon">&#9776;</div>
+    <div>Avisos de Mantenimientos.net</div>
+    <div class="logo-circle">🔥</div>
+  </header>
+
+  <div class="main">
+    <div class="flame-logo">🔥</div>
+    <div class="company-name">SISTEMA DE AVISOS DE MANTENIMIENTO</div>
+    <button class="login-button">Ingresar</button>
+    <div class="stay-connected">
+      <label for="toggle">Permanecer conectado</label>
+      <input type="checkbox" id="toggle">
+    </div>
+  </div>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const btn = document.querySelector('.login-button');
+      if (btn) {
+        btn.addEventListener('click', function () {
+          window.location.href = 'dashboard.html';
+        });
+      }
+    });
+  </script>
+</body>
+</html>
